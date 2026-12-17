@@ -174,6 +174,10 @@ Nested properties should use dot notation, for example, `database.server`.
     # Disable weekly backups
     spinupwp sites:backups:schedule <site_id> --weekly-days=none
 
+    # Back up a site's database and files now (add --database or --files to back up only one)
+    spinupwp sites:backups:create <site_id>
+    spinupwp sites:backups:create <site_id> --note="Before the plugin update"
+
     # Update the site user's SSH authentication (--ssh-key-id replaces the site user's keys)
     spinupwp sites:site-user <site_id> --authentication=publickey --ssh-key-id=1 --ssh-key-id=2
 
